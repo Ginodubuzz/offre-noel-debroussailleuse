@@ -113,7 +113,7 @@ p{margin:0}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:url('../assets/img/decor-snow.svg') center/cover no-repeat;opacity:.9}
 .hero-garland{position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:1180px;max-width:none;height:335px;
   background:url('../assets/img/decor-garland.svg') top center/100% auto no-repeat;z-index:0;pointer-events:none}
-.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.06fr .94fr;gap:38px;align-items:center;padding:222px 0 74px}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.06fr .94fr;gap:38px;align-items:center;padding-top:222px;padding-bottom:74px}
 .eyebrow{display:inline-flex;align-items:center;gap:12px;padding:10px 22px;border-radius:999px;font-size:.78rem;font-weight:900;
   letter-spacing:.14em;text-transform:uppercase;color:#fff;background:linear-gradient(180deg,#E02436,#B3121F);
   border:2px solid var(--gold);box-shadow:0 12px 26px -12px rgba(0,0,0,.6)}
@@ -381,7 +381,7 @@ p{margin:0}
 
 /* ---------- Responsive ---------- */
 @media (max-width:1020px){
-  .hero-inner{grid-template-columns:1fr;gap:26px;padding:212px 0 60px}
+  .hero-inner{grid-template-columns:1fr;gap:26px;padding-top:212px;padding-bottom:60px}
   .hero .lead{max-width:640px}
   .hero-visual{max-width:620px;margin:0 auto;width:100%}
   .feat-grid{grid-template-columns:1fr 1fr}
@@ -396,7 +396,7 @@ p{margin:0}
   .nav-toggle{display:flex}
   .nav .btn-wa{display:none}
   .hero-garland{width:760px;height:230px}
-  .hero-inner{padding:170px 0 54px}
+  .hero-inner{padding-top:170px;padding-bottom:54px}
 }
 @media (max-width:640px){
   html{scroll-padding-top:70px}
@@ -408,7 +408,7 @@ p{margin:0}
   .brand-txt b{font-size:1.05rem}
   .brand-txt small{font-size:.6rem;letter-spacing:.12em}
   .hero-garland{width:640px;height:200px;top:-10px}
-  .hero-inner{padding:154px 0 46px;gap:18px}
+  .hero-inner{padding-top:154px;padding-bottom:46px;gap:18px}
   .eyebrow{font-size:.66rem;padding:8px 16px;letter-spacing:.11em}
   .hero h1{font-size:clamp(2.35rem,11vw,3rem);margin-top:16px}
   .hero .lead{font-size:.98rem;line-height:1.62;margin-top:14px}
