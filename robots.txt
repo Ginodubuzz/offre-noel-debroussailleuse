@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ginodubuzz.github.io/offre-noel-debroussailleuse/sitemap.xml
